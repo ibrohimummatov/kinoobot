@@ -1,0 +1,19 @@
+{
+  "last_id": 1,
+  "movies": {
+    "1": {
+      "file_id": "BAACAgIAAxkBAAMPaZtMo9CxLOW3gGw1yJ3p6f5yaZ4AAo2PAAInethIas5j-rSHXDc6BA",
+      "caption": "🎬 <b>Test</b> (2026)\n➖➖➖➖➖➖➖➖➖➖\n🌍 Til: Uzbek\n💿 Sifat: 4k\n🎥 Rejissyor: Noma'lum\n👥 Aktyorlar: Noma'lum\n🎙 Dublaj: Noma'lum\n➖➖➖➖➖➖➖➖➖➖\n📌 <b>YANGI KINO: ID 1</b>\n🆔 <b>Kino kodi:</b> 1\n🤖 <b>Bot:</b> @EchoKino_bot",
+      "name": "Test",
+      "lang": "Uzbek",
+      "year": "2026",
+      "quality": "4k",
+      "director": "Noma'lum",
+      "actors": "Noma'lum",
+      "dubbing": "Noma'lum",
+      "keywords": "test",
+      "views": 16,
+      "added_time": "2026-02-22T23:37:22.851071"
+    }
+  }
+}

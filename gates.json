@@ -1,0 +1,19 @@
+{
+  "request_gates": [],
+  "public_gates": [
+    {
+      "chat_id": -1003779968056,
+      "link": "t.me/echo_kod",
+      "title": "Echo Kino kod",
+      "username": "@echo_kod",
+      "members": 2,
+      "added_time": "2026-02-23 00:07:38"
+    }
+  ],
+  "verified_users": {},
+  "settings": {
+    "maintenance_mode": false,
+    "max_results": 20,
+    "allow_comments": true
+  }
+}

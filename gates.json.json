@@ -1,0 +1,10 @@
+{
+  "request_gates": [],
+  "public_gates": [],
+  "verified_users": {},
+  "settings": {
+    "maintenance_mode": false,
+    "max_results": 20,
+    "allow_comments": true
+  }
+}
